@@ -1,0 +1,10 @@
+{
+  "name": "thulirjs-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node ../../src/cli.ts build",
+    "deploy": "node ../../src/cli.ts deploy",
+    "start": "node ../../src/cli.ts start"
+  }
+}

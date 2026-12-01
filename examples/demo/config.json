@@ -1,0 +1,7 @@
+{
+  "mode": "hybrid",
+  "routes": "./src/routes.ts",
+  "outDir": "dist",
+  "port": 4080,
+  "base": "/"
+}

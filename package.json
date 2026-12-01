@@ -1,0 +1,39 @@
+{
+  "name": "thulirjs",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "thulirjs": "./dist/package/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/package/index.d.ts",
+      "import": "./dist/package/index.js"
+    },
+    "./codegen": {
+      "types": "./dist/package/runtime/codegen.d.ts",
+      "import": "./dist/package/runtime/codegen.js"
+    }
+  },
+  "files": [
+    "dist/package"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prepack": "npm run build",
+    "start": "npm --prefix examples/demo start",
+    "test": "node --import ./test/register.js --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "esbuild": "^0.25.12"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.0",
+    "linkedom": "^0.18.12",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
